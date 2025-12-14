@@ -1,0 +1,15 @@
+{
+  "baseFontSizeAction": true,
+  "cssTheme": "Rosé Pine",
+  "theme": "obsidian",
+  "enabledCssSnippets": [
+    "colored_folders"
+  ],
+  "textFontFamily": "Dank Mono",
+  "nativeMenus": true,
+  "interfaceFontFamily": "Dank Mono",
+  "monospaceFontFamily": "Dank Mono",
+  "showViewHeader": true,
+  "showRibbon": true,
+  "baseFontSize": 13
+}

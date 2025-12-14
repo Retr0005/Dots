@@ -1,0 +1,14 @@
+{
+  "strictLineBreaks": false,
+  "spellcheck": false,
+  "vimMode": true,
+  "showInlineTitle": true,
+  "showLineNumber": true,
+  "pdfExportSettings": {
+    "includeName": true,
+    "pageSize": "A4",
+    "landscape": true,
+    "margin": "2",
+    "downscalePercent": 100
+  }
+}
